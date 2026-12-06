@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hndl-fair"
+version = "0.1.0"
+description = "Puts a dollar figure on harvest-now-decrypt-later risk: FAIR-style Monte Carlo of quantum computer arrival, data shelf life and capture, and the value of migrating sooner."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+hndl-fair = "hndl_fair.cli:main"
+
+[tool.setuptools]
+packages = ["hndl_fair"]

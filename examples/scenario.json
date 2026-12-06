@@ -1,0 +1,16 @@
+{
+  "_note": "PLACEHOLDER beliefs and values for illustration. Use your own calibrated estimates; the arrival curve is a belief, not a forecast.",
+  "currency": "USD",
+  "start_year": 2027,
+  "horizon_year": 2060,
+  "discount_rate": 0.05,
+  "arrival_curve": [[2030, 0.02], [2033, 0.10], [2035, 0.20], [2040, 0.45], [2045, 0.65], [2055, 0.85]],
+  "assets": [
+    {"name": "patient-records", "records_per_year": 2000000, "shelf_life_years": 25, "capture_prob": 0.3,
+     "exploit_prob": 0.2, "value_per_record": [5, 80], "migrated_year": 2031, "already_captured_years": 3},
+    {"name": "payment-sessions", "records_per_year": 50000000, "shelf_life_years": 1, "capture_prob": 0.3,
+     "exploit_prob": 0.05, "value_per_record": [0.01, 0.5], "migrated_year": 2029},
+    {"name": "m-and-a-documents", "records_per_year": 500, "shelf_life_years": 10, "capture_prob": 0.5,
+     "exploit_prob": 0.5, "value_per_record": [20000, 2000000], "migrated_year": 2032}
+  ]
+}
