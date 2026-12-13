@@ -16,6 +16,12 @@ Asset inputs: records per year, shelf life, chance traffic is captured, chance i
 
 **The example beliefs and values are placeholders.** The arrival curve is a belief, not a forecast: take it from your own threat intelligence or published expert surveys, and test several.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/hndl-fair.git"
+```
+
 ## Related work
 
 pyCRQ is a general Open FAIR Monte Carlo library; browser calculators score HNDL exposure qualitatively. We found no open tool that models HNDL loss in money with arrival uncertainty and data shelf life.
